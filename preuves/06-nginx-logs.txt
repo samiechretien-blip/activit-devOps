@@ -1,0 +1,9 @@
+Sortie copiée depuis PowerShell : docker ps; docker logs --tail 5 serveur_web
+
+CONTAINER ID   IMAGE          COMMAND                  CREATED              STATUS              PORTS                                     NAMES
+1b4a729d6dd0   nginx:alpine   "/docker-entrypoint.…"   About a minute ago   Up About a minute   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   serveur_web
+2026/12/26 13:55:15 [notice] 1#1: start worker process 30
+2026/12/26 13:55:15 [notice] 1#1: start worker process 31
+2026/12/26 13:55:15 [notice] 1#1: start worker process 32
+2026/12/26 13:55:15 [notice] 1#1: start worker process 33
+172.17.0.1 - - [26/Dec/2026:13:55:23 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36" "-"
